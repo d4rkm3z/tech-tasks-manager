@@ -1,0 +1,13 @@
+.container {
+  display: flex;
+  height: 100vh;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+  align-items: center;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+}
